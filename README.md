@@ -8,6 +8,7 @@
 6. скачайте версию 1.16.5 Forge
 7. откройте игру и наслаждайтесь 
 P.S визуал открывается на Right Shift. если у вас не работает мод , то скачайте Java 8
+если вы  скрываете - закрываете игру , то сыграет писк , это норма
 # English ReadMe
 1. Download the .jar file.
 2. Open Win+R and type %appdata%.
@@ -17,3 +18,4 @@ P.S визуал открывается на Right Shift. если у вас н�
 6. Download version 1.16.5 Forge.
 7. Open the game and enjoy.
 P.S. The visual opens on Right Shift. If the mod doesn’t work, download Java 8.
+If you hide or close the game, a beep will sound — that’s normal.
